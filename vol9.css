@@ -1,0 +1,196 @@
+ * {cursor: url(https://cur.cursors-4u.net/cursors/cur-11/cur1039.cur), auto !important;} 
+
+
+body{
+
+background-image: url(img/e60c4ae6305c1b5d57e9954166761db9.gif);
+background-size: cover;
+
+
+}
+#header{
+
+color: hwb(0 100% 0%);
+font-family: sans-serif;
+
+ text-shadow: 2px 2px 5px hwb(0 100% 0%);
+    
+}
+
+#volume8{
+
+    color: hsl(0, 0%, 0%);
+font-family: sans-serif;
+
+color: #ffffff;
+
+
+}
+
+#volume8:hover{
+
+text-decoration: wavy;
+    letter-spacing: 2px;
+    font-size: x-large;
+    color: hwb(0 0% 100%);
+
+
+}
+
+#num1{
+
+
+
+     font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 30%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+}
+
+#stars{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+   text-shadow: 2px 2px 5px hwb(0 99% 0%);
+
+}
+
+#num3{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+   margin-left: -60%;
+
+
+}
+
+#high{
+
+
+
+ margin-left: -60%;
+ margin-top: -26%;
+
+
+}
+
+#ok{
+
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+margin-top: -6%;
+
+
+
+}
+
+#Madonna{
+
+
+    margin-top: -22%;
+}
+
+#flats{
+
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+   margin-left: 60%;
+   margin-top: -10%;
+
+
+}
+
+#miu{
+
+
+margin-left: 60%;
+
+}
+
+#num4{
+
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+   margin-left: -60%;
+  margin-top: 5%;
+
+}
+
+#hill{
+
+ margin-left: -60%;
+ margin-top: -2%;
+
+}
+
+#choke{
+
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+margin-top: -9%;
+
+}
+
+#enough{
+
+margin-top: -32%;
+
+}
+#anora{
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+
+ margin-left: 60%;
+    margin-top: -5%;
+
+}
+
+#ani{
+
+
+ margin-left: 60%;
+
+  margin-top: -25%;
+}
+
+#last{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: hwb(0 100% 0%);
+  width: 20%;
+   text-shadow: 2px 2px 5px lab(0% 0 0);
+
+}
